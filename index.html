@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DYCoconut - Kẹo Dừa Bến Tre Cao Cấp. Hương vị truyền thống, chế tác tinh xảo.">
+    <title>DYCoconut | Kẹo Dừa Bến Tre Cao Cấp</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="index.css">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="#" class="logo">DY<span>Coconut</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Trang chủ</a></li>
+                <li><a href="story.html">Câu chuyện</a></li>
+                <li><a href="products.html">Sản phẩm</a></li>
+                <li><a href="#" id="contactBtn">Liên hệ</a></li>
+                <li><a href="#login">Đăng nhập</a></li>
+            </ul>
+            <a href="products.html" class="nav-btn">Mua ngay</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <!-- Fetching the generated hero image -->
+        <img src="banner1.png" alt="DYCoconut Premium Background" class="hero-bg">
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <span class="hero-subtitle">Nghệ thuật làm kẹo dừa Bến Tre chính gốc</span>
+            <h1 class="hero-title">Trải Nghiệm Hương Vị Truyền Thống</h1>
+            <p class="hero-desc">Đắm chìm trong sự ngọt ngào, béo ngậy của kẹo dừa Việt Nam chính gốc, được làm thủ công
+                với sự tận tâm và truyền thống ngay tại trung tâm Bến Tre.</p>
+            <div>
+                <a href="products.html" class="btn-primary">Khám phá bộ sưu tập</a>
+                <a href="story.html" class="btn-secondary">Câu chuyện của chúng tôi</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="about-container">
+            <div class="about-image">
+                <a href="story.html"> 
+                <img src="banner2.jpg" alt="Kẹo dừa Bến Tre">
+            </a>
+            </div>
+    
+            <div class="about-text">
+                <h2>Tinh Hoa Đất Dừa Bến Tre</h2>
+                <p>
+                    Chào mừng bạn đến với <strong>DYCoconut</strong>, nơi mỗi viên kẹo đều kể một câu chuyện
+                    về những vườn dừa xanh mướt của Bến Tre...
+                </p>
+                <p>
+                    Chúng tôi chỉ lựa chọn những trái dừa ngon nhất để tạo nên hương vị béo ngậy,
+                    dẻo thơm và khó quên.
+                </p>
+                <a href="story.html" class="about-btn">Tìm hiểu thêm →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products section-padding">
+        <div class="container">
+            <h2 class="section-title">Bộ Sưu Tập Đặc Trưng</h2>
+            <p class="section-subtitle">Khám phá các hương vị tinh tế của chúng tôi, được đóng gói cẩn thận để giữ trọn
+                độ tươi ngon và hương vị.</p>
+
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="product-tag">Bán chạy nhất</span>
+                        <a href="product-1.html">
+                            <img src="kd nguyen ban.png" alt="Kẹo dừa nguyên bản">
+                        </a>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title"><a href="product-1.html">Nguyên Bản Truyền Thống</a></h3>
+                        <p class="product-desc">Công thức và quy trình lâu đời với nước cốt dừa nguyên chất đậm đặc cho
+                            trải nghiệm dẻo mịn.</p>
+                        <div class="product-price-row">
+                            <span class="price">125.000₫</span>
+                            <div class="product-actions">
+                                <a href="checkout.php" class="cart-btn" title="Thêm vào giỏ"><i
+                                        class="fas fa-cart-plus"></i></a>
+                                <a href="checkout.php?sp=1" class="buy-now-btn">Mua ngay</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="product-tag">Mới</span>
+                        <a href="product-2.html">
+                            <img src="kd la dua.png" alt="Kẹo dừa lá dứa">
+                        </a>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title"><a href="product-2.html">Hương Lá Dứa Tươi</a></h3>
+                        <p class="product-desc">Sự kết hợp tuyệt vời giữa hai lớp kẹo cùng hương lá dứa thanh mát.</p>
+                        <div class="product-price-row">
+                            <span class="price">135.000₫</span>
+                            <div class="product-actions">
+                                <a href="checkout.php" class="cart-btn" title="Thêm vào giỏ"><i
+                                        class="fas fa-cart-plus"></i></a>
+                                <a href="checkout.php?sp=2" class="buy-now-btn">Mua ngay</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <a href="product-3.html">
+                            <img src="hopqua caocap.png" alt="Hộp quà kẹo dừa">
+                        </a>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title"><a href="product-3.html">Hộp Quà Cao Cấp</a></h3>
+                        <p class="product-desc">Những hương vị tinh túy nhất, đóng gói sang trọng, hoàn hảo làm quà
+                            biếu.</p>
+                        <div class="product-price-row">
+                            <span class="price">450.000₫</span>
+                            <div class="product-actions">
+                                <a href="checkout.php" class="cart-btn" title="Thêm vào giỏ"><i
+                                        class="fas fa-cart-plus"></i></a>
+                                <a href="checkout.php?sp=3" class="buy-now-btn">Mua ngay</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>DY<span>Coconut</span></h3>
+                    <p>Kẹo Dừa Bến Tre Cao Cấp, mang hương vị truyền thống của Việt Nam vươn ra thế giới.</p>
+                    <div style="display: flex; gap: 1rem; font-size: 1.2rem;">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Cửa hàng</h4>
+                    <ul>
+                        <li><a href="#products">Tất cả sản phẩm</a></li>
+                        <li><a href="product-1.html">Vị truyền thống</a></li>
+                        <li><a href="product-3.html">Hộp quà tặng</a></li>
+                        <li><a href="#">Hợp tác đại lý</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Về DYCoconut</h4>
+                    <ul>
+                        <li><a href="story.html">Câu chuyện thương hiệu</a></li>
+                        <li><a href="#">Quy trình sản xuất</a></li>
+                        <li><a href="#">Cam kết chất lượng</a></li>
+                        <li><a href="#">Tin tức & Sự kiện</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Hỗ trợ khách hàng</h4>
+                    <ul>
+                        <li><a href="#">Chính sách vận chuyển</a></li>
+                        <li><a href="#">Đổi trả & Hoàn tiền</a></li>
+                        <li><a href="#">Câu hỏi thường gặp</a></li>
+                        <li><a href="#">Bảo mật thông tin</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Liên hệ với chúng tôi</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Đường Đồng Khởi, TP. Bến Tre</p>
+                    <p><i class="fas fa-phone"></i> +84 123 456 789</p>
+                    <p><i class="fas fa-envelope"></i> contact@dycoconut.vn</p>
+                    <div class="payment-icons" style="margin-top: 1rem; font-size: 1.5rem; color: white;">
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 DYCoconut Bến Tre. Bảo lưu mọi quyền.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Đăng nhập -->
+    <div class="modal-overlay" id="registerModal">
+        <div class="modal-content">
+            <span class="modal-close" id="closeModal">&times;</span>
+
+            <div id="loginFormContent">
+                <div class="modal-header">
+                    <h2>Đăng Nhập</h2>
+                    <p>Chào mừng bạn quay lại với DYCoconut</p>
+                </div>
+                <form id="loginForm" method="POST"action="login.php">
+                    <div class="form-group">
+                        <label for="loginEmail">Email</label>
+                        <input type="email" name="email" id="loginEmail" placeholder="Nhập email của bạn" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPass">Mật khẩu</label>
+                        <input type="password" name="password" id="loginPass" placeholder="Nhập mật khẩu" required>
+                    </div>
+                    <button type="submit" name ="login"class="submit-btn">Đăng Nhập Ngay</button>
+                    <p style="text-align: center; margin-top: 1.5rem; font-size: 0.9rem;">
+                        Chưa có tài khoản? <a href="#" id="showRegister" style="color: var(--primary-color); font-weight: 700;">Đăng ký ngay</a>
+                    </p>
+                </form>
+            </div>
+
+            <div id="registerFormContent" style="display: none;">
+                <div class="modal-header">
+                    <h2>Đăng Ký Thành Viên</h2>
+                    <p>Nhận ngay ưu đãi hấp dẫn từ DYCoconut</p>
+                </div>
+                <form id="registrationForm" method="POST"action="login.php">
+                    <div class="form-group">
+                        <label for="fullName">Họ tên</label>
+                        <input type="text" name="fullname" id="fullname" placeholder="Nhập họ và tên" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Số điện thoại</label>
+                        <input type="tel" name="phone" id="phone" placeholder="Nhập số điện thoại" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" name="email" id="email" placeholder="Nhập địa chỉ email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="regPass">Mật khẩu</label>
+                        <input type="password" name="password" id="regPass" placeholder="Tạo mật khẩu" required>
+                    </div>
+                    <button type="submit" name="register" class="submit-btn highlight">Gửi Đăng Ký</button>
+                    <p style="text-align: center; margin-top: 1.5rem; font-size: 0.9rem;">
+                        Đã có tài khoản? <a href="#" id="showLogin" style="color: var(--primary-color); font-weight: 700;">Quay lại Đăng nhập</a>
+                    </p>
+                </form>
+            </div>
+
+            <div class="success-message" id="successMessage">
+                <div class="success-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h2 id="successTitle">Thao tác thành công!</h2>
+                <p id="successText">Cảm ơn bạn đã quan tâm đến DYCoconut.</p>
+                <button class="submit-btn" id="finishBtn">Đóng</button>
+            </div>
+        </div>
+    </div>
+    <!-- Modal Liên hệ -->
+    <div class="modal-overlay" id="contactModal">
+        <div class="modal-content">
+            <span class="modal-close" id="closeContactModal">&times;</span>
+            <div id="contactFormContent">
+                <div class="modal-header">
+                    <h2>Gửi Lời Nhắn</h2>
+                    <p>Chia sẻ yêu cầu của bạn, chúng tôi sẽ phản hồi trong giây lát</p>
+                </div>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="cName">Họ và tên</label>
+                        <input type="text" id="cName" placeholder="Tên của bạn" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cEmail">Email</label>
+                        <input type="email" id="cEmail" placeholder="Email liên hệ" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cMessage">Nội dung câu chuyện</label>
+                        <textarea id="cMessage" rows="4"
+                            style="width: 100%; padding: 1rem; border: 2px solid #eee; border-radius: var(--radius-md); font-family: inherit; font-size: 1rem; resize: none;"
+                            placeholder="Bạn muốn chia sẻ điều gì với chúng tôi?"></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn highlight">Gửi Lời Nhắn Ngay</button>
+                </form>
+            </div>
+            <div class="success-message" id="contactSuccess">
+                <div class="success-icon">
+                    <i class="fas fa-paper-plane"></i>
+                </div>
+                <h2>Đã gửi thành công!</h2>
+                <p>Cảm ơn bạn đã quan tâm. DYCoconut sẽ sớm phản hồi lời nhắn của bạn.</p>
+                <button class="submit-btn" id="finishContactBtn">Tuyệt vời</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Modal Account logic (Login/Register toggle)
+        const registerLink = document.querySelector('a[href="#login"]'); // Đã đổi theo text href mới của bạn
+        const registerModal = document.getElementById('registerModal');
+        const closeModal = document.getElementById('closeModal');
+        const finishBtn = document.getElementById('finishBtn');
+
+        const loginContent = document.getElementById('loginFormContent');
+        const registerContent = document.getElementById('registerFormContent');
+        const successMessage = document.getElementById('successMessage');
+
+        const showRegister = document.getElementById('showRegister');
+        const showLogin = document.getElementById('showLogin');
+
+        const openModal = (m) => {
+            m.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            // Mặc định luôn hiện form đăng nhập khi mở
+            loginContent.style.display = 'block';
+            registerContent.style.display = 'none';
+            successMessage.style.display = 'none';
+        };
+
+        const closeModalFn = (m) => {
+            m.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        };
+
+        // Mở modal khi nhấn "Đăng nhập" trên menu
+        registerLink.addEventListener('click', (e) => {
+            e.preventDefault();
+            openModal(registerModal);
+        });
+
+        // Chuyển sang Đăng ký
+        showRegister.addEventListener('click', (e) => {
+            e.preventDefault();
+            loginContent.style.display = 'none';
+            registerContent.style.display = 'block';
+        });
+
+        // Quay lại Đăng nhập
+        showLogin.addEventListener('click', (e) => {
+            e.preventDefault();
+            registerContent.style.display = 'none';
+            loginContent.style.display = 'block';
+        });
+
+        closeModal.addEventListener('click', () => closeModalFn(registerModal));
+        finishBtn.addEventListener('click', () => closeModalFn(registerModal));
+
+       // Xử lý Submit Đăng nhập
+
+
+    
+
+        // Giữ nguyên phần Modal Contact logic bên dưới của bạn...
+        const contactBtn = document.getElementById('contactBtn');
+        const contactModal = document.getElementById('contactModal');
+        const closeContact = document.getElementById('closeContactModal');
+        const finishContact = document.getElementById('finishContactBtn');
+        const contactForm = document.getElementById('contactForm');
+
+        const openCModal = (m) => {
+            m.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        };
+
+        const closeCModalFn = (m, contentId, successId, form) => {
+            m.classList.remove('active');
+            document.body.style.overflow = 'auto';
+            setTimeout(() => {
+                document.getElementById(contentId).style.display = 'block';
+                document.getElementById(successId).style.display = 'none';
+                if (form) form.reset();
+            }, 300);
+        };
+
+        contactBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            openCModal(contactModal);
+        });
+
+        closeContact.addEventListener('click', () => closeCModalFn(contactModal, 'contactFormContent', 'contactSuccess', contactForm));
+        finishContact.addEventListener('click', () => closeCModalFn(contactModal, 'contactFormContent', 'contactSuccess', contactForm));
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            document.getElementById('contactFormContent').style.display = 'none';
+            document.getElementById('contactSuccess').style.display = 'block';
+        });
+
+        window.addEventListener('click', (e) => {
+            if (e.target.classList.contains('modal-overlay')) {
+                closeModalFn(e.target);
+            }
+        });
+    </script>
+</body>
+
+</html>

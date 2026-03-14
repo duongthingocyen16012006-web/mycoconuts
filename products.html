@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Khám phá bộ sưu tập kẹo dừa Bến Tre cao cấp của DYCoconut.">
+    <title>Sản Phẩm | DYCoconut Bến Tre</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="index.css">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        .page-header {
+            padding: 10rem 0 4rem;
+            background: linear-gradient(rgba(56, 102, 65, 0.9), rgba(56, 102, 65, 0.9)), url('assets/dycoconut_hero_1772856031092.png');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+        }
+        
+        .page-header h1 {
+            font-size: 3.5rem;
+            color: white;
+            margin-bottom: 1rem;
+        }
+        
+        .page-header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .product-filters {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin: 3rem 0;
+            flex-wrap: wrap;
+        }
+        
+        .filter-btn {
+            padding: 0.6rem 1.5rem;
+            border-radius: var(--radius-full);
+            border: 2px solid var(--primary-color);
+            background: transparent;
+            color: var(--primary-color);
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition-normal);
+        }
+        
+        .filter-btn.active, .filter-btn:hover {
+            background: var(--primary-color);
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">DY<span>Coconut</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="story.html">Câu chuyện</a></li>
+                <li><a href="products.html" class="active" style="color: var(--accent-color);">Sản phẩm</a></li>
+                <li><a href="index.html#contact">Liên hệ</a></li>
+                <li><a href="index.html#register">Đăng kí</a></li>
+            </ul>
+            <a href="checkout.php" class="nav-btn">Mua ngay</a>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Bộ Sưu Tập Tận Tâm</h1>
+            <p>Từ những hương vị truyền thống đến những sáng tạo hiện đại, mỗi sản phẩm là một tình yêu gửi trao.</p>
+        </div>
+    </section>
+
+    <!-- Full Products Grid -->
+    <section class="products section-padding">
+        <div class="container">
+            <div class="product-grid">
+                
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="product-tag">Bán chạy nhất</span>
+                        <a href="product-1.html">
+                            <img src="kd nguyen ban.png" alt="Kẹo dừa nguyên bản">
+                        </a>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title"><a href="product-1.html">Nguyên Bản Truyền Thống</a></h3>
+                        <p class="product-desc">Công thức lâu đời với nước cốt dừa nguyên chất đậm đặc.</p>
+                        <div class="product-price-row">
+                            <span class="price">125.000₫</span>
+                            <div class="product-actions">
+                                <a href="checkout.php" class="cart-btn"><i class="fas fa-cart-plus"></i></a>
+                                <a href="checkout.php?sp=1" class="buy-now-btn">Mua ngay</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="product-tag">Hương lá dứa</span>
+                        <a href="product-2.html">
+                            <img src="kd la dua.png" alt="Kẹo dừa lá dứa">
+                        </a>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title"><a href="product-2.html">Hương Lá Dứa Tươi</a></h3>
+                        <p class="product-desc">Sự kết hợp tuyệt vời giữa nước cốt dừa và lá dứa thanh mát.</p>
+                        <div class="product-price-row">
+                            <span class="price">135.000₫</span>
+                            <div class="product-actions">
+                                <a href="checkout.php" class="cart-btn"><i class="fas fa-cart-plus"></i></a>
+                                <a href="checkout.php?sp=2" class="buy-now-btn">Mua ngay</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="product-tag">Quà tặng</span>
+                        <a href="product-3.html">
+                            <img src="hopqua caocap.png" alt="Hộp quà kẹo dừa">
+                        </a>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title"><a href="product-3.html">Hộp Quà Cao Cấp</a></h3>
+                        <p class="product-desc">Đóng gói sang trọng, món quà hoàn hảo cho người thân.</p>
+                        <div class="product-price-row">
+                            <span class="price">450.000₫</span>
+                            <div class="product-actions">
+                                <a href="checkout.php" class="cart-btn"><i class="fas fa-cart-plus"></i></a>
+                                <a href="checkout.php?sp=3" class="buy-now-btn">Mua ngay</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4: New (Durian) -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="product-tag">Mới</span>
+                        <a href="product-4.html">
+                            <img src="keoduasaurieng.png" alt="Kẹo dừa sầu riêng">
+                        </a>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title"><a href="product-4.html">Kẹo Dừa Sầu Riêng</a></h3>
+                        <p class="product-desc">Vị béo ngậy của dừa hòa quyện cùng hương sầu riêng Ri6 đậm đà.</p>
+                        <div class="product-price-row">
+                            <span class="price">145.000₫</span>
+                            <div class="product-actions">
+                                <a href="checkout.php" class="cart-btn"><i class="fas fa-cart-plus"></i></a>
+                                <a href="checkout.php?sp=4" class="buy-now-btn">Mua ngay</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5: New (Cacao) -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="product-tag">Mới</span>
+                        <a href="product-5.html">
+                            <img src="keoduacacao.png" alt="Kẹo dừa cacao">
+                        </a>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title"><a href="product-5.html">Kẹo Dừa Cacao</a></h3>
+                        <p class="product-desc">Vị cacao đắng nhẹ cân bằng hoàn hảo với độ béo của dừa.</p>
+                        <div class="product-price-row">
+                            <span class="price">140.000₫</span>
+                            <div class="product-actions">
+                                <a href="checkout.php" class="cart-btn"><i class="fas fa-cart-plus"></i></a>
+                                <a href="checkout.php?sp=5" class="buy-now-btn">Mua ngay</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6: New (Taro) -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="product-tag">Mới</span>
+                        <a href="product-6.html">
+                            <img src="keoduakhoaimon.png" alt="Kẹo dừa khoai môn">
+                        </a>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title"><a href="product-6.html">Kẹo Dừa Khoai Môn</a></h3>
+                        <p class="product-desc">Vị khoai môn bùi bùi quyện cùng cốt dừa dẻo ngọt, thơm dịu.</p>
+                        <div class="product-price-row">
+                            <span class="price">130.000₫</span>
+                            <div class="product-actions">
+                                <a href="checkout.php" class="cart-btn"><i class="fas fa-cart-plus"></i></a>
+                                <a href="checkout.php?sp=6" class="buy-now-btn">Mua ngay</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>DY<span>Coconut</span></h3>
+                    <p>Mang hương vị truyền thống Việt Nam vươn ra thế giới.</p>
+                    <div style="display: flex; gap: 1rem; font-size: 1.2rem;">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Cửa hàng</h4>
+                    <ul>
+                        <li><a href="products.html">Tất cả sản phẩm</a></li>
+                        <li><a href="product-1.html">Vị truyền thống</a></li>
+                        <li><a href="product-4.html">Vị sầu riêng</a></li>
+                        <li><a href="product-5.html">Vị cacao</a></li>
+                        <li><a href="product-6.html">Vị khoai môn</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Về DYCoconut</h4>
+                    <ul>
+                        <li><a href="story.html">Câu chuyện thương hiệu</a></li>
+                        <li><a href="#">Quy trình sản xuất</a></li>
+                        <li><a href="#">Cam kết chất lượng</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Liên hệ</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> TP. Bến Tre, Việt Nam</p>
+                    <p><i class="fas fa-phone"></i> +84 123 456 789</p>
+                    <p><i class="fas fa-envelope"></i> contact@dycoconut.vn</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 DYCoconut. Bảo lưu mọi quyền.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

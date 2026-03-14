@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kẹo Dừa Khoai Môn Đặc Sản | DYCoconut</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="product-detail.css">
+    <link rel="stylesheet" href="product-detail.css?v=2">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">DY<span>Coconut</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="story.html">Câu chuyện</a></li>
+                <li><a href="products.html">Sản phẩm</a></li>
+                <li><a href="index.html#contact">Liên hệ</a></li>
+            </ul>
+            <a href="checkout.php?sp=6" class="nav-btn">Mua ngay</a>
+        </div>
+    </header>
+
+    <main class="section-padding">
+        <div class="product-detail-container">
+            <div class="product-gallery">
+                <img src="keoduakhoaimon.png" alt="Kẹo Dừa Khoai Môn">
+            </div>
+
+            <div class="product-content">
+                <div class="product-meta">
+                    <div class="meta-item"><i class="fas fa-heart"></i> Được yêu thích</div>
+                    <div class="meta-item"><i class="fas fa-leaf"></i> 100% Tự nhiên</div>
+                    <div class="meta-item"><i class="fas fa-magic"></i> Vị ngọt thanh</div>
+                </div>
+
+                <div class="title-frame">
+                    <h1>Kẹo Dừa Khoai Môn</h1>
+                </div>
+
+                <div class="product-price">130.000₫</div>
+
+                <div class="product-tabs">
+                    <div class="tab-nav">
+                        <div class="tab-btn active" onclick="openTab(event, 'intro')">Giới thiệu</div>
+                        <div class="tab-btn" onclick="openTab(event, 'ingredients')">Thành phần</div>
+                        <div class="tab-btn" onclick="openTab(event, 'origin')">Nguồn gốc</div>
+                    </div>
+
+                    <div id="intro" class="tab-pane active">
+                        <p>Kẹo dừa khoai môn là sự kết hợp tinh tế giữa cốt dừa béo ngậy và khoai môn thơm bùi, dẻo ngọt. Màu tím tự nhiên của khoai môn quyện vào lớp kẹo trắng ngần tạo nên những đường vân đẹp mắt.</p>
+                        <p>Hương vị nhẹ nhàng, thanh tao, rất phù hợp để nhâm nhi cùng tách trà nóng trong những buổi gặp gỡ thân tình.</p>
+                    </div>
+
+                    <div id="ingredients" class="tab-pane">
+                        <p>Nguyên liệu tự nhiên, không phẩm màu:</p>
+                        <ul class="ingredient-list">
+                            <li><i class="fas fa-check-circle"></i> Nước cốt dừa nguyên chất (60%)</li>
+                            <li><i class="fas fa-check-circle"></i> Khoai môn tươi hấp chín (15%)</li>
+                            <li><i class="fas fa-check-circle"></i> Mạch nha nếp</li>
+                            <li><i class="fas fa-check-circle"></i> Đường cát trắng</li>
+                        </ul>
+                    </div>
+
+                    <div id="origin" class="tab-pane">
+                        <p>Khoai môn được tuyển chọn từ những vùng đất thịt màu mỡ, đảm bảo độ dẻo và bùi nhất. Kết hợp cùng dừa khô Bến Tre, chúng tôi tạo nên một dải hương vị đặc trưng của miền Tây sông nước.</p>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <a href="checkout.php?sp=6" class="buy-now-btn">Mua ngay bây giờ<i class="fas fa-arrow-right"></i></a>
+                    <a href="products.html" class="back-to-home"><i class="fas fa-chevron-left"></i> Quay lại cửa hàng</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function openTab(evt, tabName) {
+            var i, tabPane, tabBtn;
+            tabPane = document.getElementsByClassName("tab-pane");
+            for (i = 0; i < tabPane.length; i++) {
+                tabPane[i].classList.remove("active");
+            }
+            tabBtn = document.getElementsByClassName("tab-btn");
+            for (i = 0; i < tabBtn.length; i++) {
+                tabBtn[i].classList.remove("active");
+            }
+            document.getElementById(tabName).classList.add("active");
+            evt.currentTarget.classList.add("active");
+        }
+    </script>
+</body>
+
+</html>

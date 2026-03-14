@@ -1,0 +1,120 @@
+/* Stories Page Specific Styles */
+.stories-hero {
+    padding: 10rem 0 6rem;
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-light) 100%);
+    color: white;
+    text-align: center;
+}
+
+.stories-hero h1 {
+    font-size: 4rem;
+    color: white;
+    margin-bottom: 1.5rem;
+}
+
+.stories-hero p {
+    font-size: 1.25rem;
+    max-width: 700px;
+    margin: 0 auto;
+    opacity: 0.9;
+}
+
+.story-section {
+    padding: 8rem 0;
+}
+
+.story-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+    margin-bottom: 10rem;
+}
+
+.story-card:last-child {
+    margin-bottom: 0;
+}
+
+.story-card.reverse {
+    direction: rtl;
+}
+
+.story-card.reverse .story-text {
+    direction: ltr;
+}
+
+.story-visual {
+    position: relative;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+    aspect-ratio: 1/1;
+}
+
+.story-visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-slow);
+}
+
+.story-card:hover .story-visual img {
+    transform: scale(1.05);
+}
+
+.story-badge {
+    position: absolute;
+    top: 2rem;
+    left: 2rem;
+    background: white;
+    color: var(--primary-color);
+    padding: 0.5rem 1.25rem;
+    border-radius: var(--radius-full);
+    font-weight: 700;
+    font-size: 0.9rem;
+    box-shadow: var(--shadow-md);
+    z-index: 10;
+}
+
+.story-text h2 {
+    font-size: 2.8rem;
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+}
+
+.story-text .quote {
+    font-size: 1.25rem;
+    color: var(--primary-light);
+    font-style: italic;
+    margin-bottom: 2rem;
+    padding-left: 1.5rem;
+    border-left: 4px solid var(--primary-light);
+}
+
+.story-text p {
+    font-size: 1.1rem;
+    color: #555;
+    line-height: 1.8;
+}
+
+.vibrant-accent {
+    color: var(--secondary-color);
+    font-weight: 700;
+}
+
+@media (max-width: 900px) {
+    .story-card {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+        margin-bottom: 6rem;
+    }
+    
+    .story-text h2 {
+        font-size: 2.2rem;
+    }
+    
+    .stories-hero h1 {
+        font-size: 3rem;
+    }
+}
